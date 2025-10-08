@@ -1,0 +1,42 @@
+========================================
+INSTRUÇÕES PARA ADICIONAR SEU MODELO
+========================================
+
+1. COLOQUE SEU MODELO GGUF NESTA PASTA
+
+   Exemplo:
+   modelos/
+   └── seu_modelo.gguf
+
+2. FORMATOS SUPORTADOS
+
+   - Arquivos .gguf (recomendado)
+   - Modelos Hugging Face (pasta com config.json)
+
+3. MODELOS COMPATÍVEIS
+
+   - Llama 2 / Llama 3
+   - Mistral / Mixtral
+   - Phi-2 / Phi-3
+   - TinyLlama
+   - Outros modelos compatíveis com transformers
+
+4. SE NÃO TIVER MODELO GGUF
+
+   O sistema automaticamente usará um modelo base
+   do Hugging Face para demonstração:
+   - TinyLlama-1.1B-Chat-v1.0 (padrão)
+
+5. ONDE BAIXAR MODELOS
+
+   - Hugging Face: https://huggingface.co/models
+   - TheBloke: https://huggingface.co/TheBloke
+   - Ollama: https://ollama.ai/library
+
+6. TAMANHO RECOMENDADO
+
+   - Para testes: 1-3GB (modelos 7B quantizados)
+   - Para produção: 3-8GB (modelos 13B quantizados)
+   - Mínimo: 500MB (TinyLlama)
+
+========================================

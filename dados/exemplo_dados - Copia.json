@@ -1,0 +1,1456 @@
+[
+  {
+    "exemplos_dados": {
+      "dados_verificados_por_ia": {
+        "item": {
+          "title": "Notícia sobre o mercado financeiro em 2025",
+          "url": "https://financiamento.com/artigo/mercado-2025  ",
+          "platform": "web",
+          "source": "financiamento.com",
+          "domain": "financiamento.com",
+          "validation_scores": {
+            "source_reputation": 0.85,
+            "content_quality": 0.92,
+            "overall_confidence": 0.86,
+            "bot_likelihood": 0.03,
+            "cross_check_score": 0.88
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.86)",
+            "context_flag": "none",
+            "context_confidence_adjustment": 0.0,
+            "rules_triggered": [
+              "low_confidence_rejection (not triggered)",
+              "domain_for_sale_rejection (not triggered)"
+            ]
+          },
+          "metadata": {
+            "published_date": "2025-03-15",
+            "author": "Ana Silva",
+            "word_count": 850
+          }
+        },
+        "item_rejeitado": {
+          "title": "Notícia falsa sobre um novo medicamento",
+          "url": "https://fakenews.com/medicamento-2025  ",
+          "platform": "web",
+          "source": "fakenews.com",
+          "domain": "fakenews.com",
+          "validation_scores": {
+            "source_reputation": 0.10,
+            "content_quality": 0.25,
+            "overall_confidence": 0.15,
+            "bot_likelihood": 0.05,
+            "cross_check_score": 0.12
+          },
+          "ai_review": {
+            "status": "rejected",
+            "reason": "Below rejection threshold (overall_confidence = 0.15 < 0.35)",
+            "context_flag": "none",
+            "context_confidence_adjustment": 0.0,
+            "rules_triggered": [
+              "low_confidence_rejection (triggered)"
+            ]
+          },
+          "metadata": {
+            "published_date": "2025-03-14",
+            "author": "Unknown",
+            "word_count": 120
+          }
+        },
+        "item_contextual_alert": {
+          "title": "Jogo de futebol com discussão sobre política",
+          "url": "https://sportsnews.com/futebol-politica  ",
+          "platform": "web",
+          "source": "sportsnews.com",
+          "domain": "sportsnews.com",
+          "validation_scores": {
+            "source_reputation": 0.78,
+            "content_quality": 0.80,
+            "overall_confidence": 0.75,
+            "bot_likelihood": 0.08,
+            "cross_check_score": 0.72
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.75)",
+            "context_flag": "unusual_topic_for_source",
+            "context_confidence_adjustment": -0.2,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-03-16",
+            "author": "Marcos Oliveira",
+            "word_count": 450
+          }
+        },
+        "item_with_confidence_adjustment": {
+          "title": "Relatório de crescimento da indústria automotiva",
+          "url": "https://industria.com/crescimento-automotivo  ",
+          "platform": "web",
+          "source": "industria.com",
+          "domain": "industria.com",
+          "validation_scores": {
+            "source_reputation": 0.90,
+            "content_quality": 0.95,
+            "overall_confidence": 0.80,
+            "bot_likelihood": 0.02,
+            "cross_check_score": 0.91
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.80)",
+            "context_flag": "none",
+            "context_confidence_adjustment": 0.0,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-03-10",
+            "author": "Carlos Mendes",
+            "word_count": 1100
+          }
+        },
+        "item_multimidia": {
+          "title": "Vídeo sobre novas tendências de consumo",
+          "url": "https://youtube.com/tendencias-consumo-2025",
+          "platform": "youtube",
+          "source": "youtube.com",
+          "domain": "youtube.com",
+          "validation_scores": {
+            "source_reputation": 0.85,
+            "content_quality": 0.88,
+            "overall_confidence": 0.82,
+            "bot_likelihood": 0.05,
+            "cross_check_score": 0.80,
+            "audio_quality_score": 0.9,
+            "video_quality_score": 0.85,
+            "deepfake_likelihood": 0.01
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.82)",
+            "context_flag": "none",
+            "context_confidence_adjustment": 0.0,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-03-12",
+            "author": "Canal de Análise de Mercado",
+            "duration": "PT15M30S",
+            "view_count": 125000,
+            "like_count": 8500,
+            "comment_count": 1200
+          }
+        },
+        "item_redes_sociais": {
+          "title": "Postagem sobre análise de mercado por influenciador",
+          "url": "https://twitter.com/influenciador/status/1234567890",
+          "platform": "twitter",
+          "source": "twitter.com",
+          "domain": "twitter.com",
+          "validation_scores": {
+            "source_reputation": 0.75,
+            "content_quality": 0.80,
+            "overall_confidence": 0.78,
+            "bot_likelihood": 0.15,
+            "cross_check_score": 0.82,
+            "user_authenticity": 0.9,
+            "engagement_rate": 0.08
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.78)",
+            "context_flag": "highly_engaged_content",
+            "context_confidence_adjustment": 0.1,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-03-13",
+            "author": "Influenciador_X",
+            "followers": 500000,
+            "following": 1200,
+            "retweet_count": 2500,
+            "like_count": 15000
+          }
+        },
+        "item_dados_abertos": {
+          "title": "Dataset de indicadores econômicos",
+          "url": "https://dados.gov.br/dataset/indicadores-economicos-2024",
+          "platform": "dados_abertos",
+          "source": "dados.gov.br",
+          "domain": "dados.gov.br",
+          "validation_scores": {
+            "source_reputation": 0.98,
+            "content_quality": 0.95,
+            "overall_confidence": 0.97,
+            "bot_likelihood": 0.00,
+            "cross_check_score": 0.99
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.97), source is official government data",
+            "context_flag": "official_data_source",
+            "context_confidence_adjustment": 0.05,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2024-12-31",
+            "author": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+            "format": "CSV",
+            "size": "150MB",
+            "columns": [
+              "ano",
+              "mes",
+              "regiao",
+              "produto_interno_bruto",
+              "indice_precos_consumidor",
+              "taxa_desemprego"
+            ]
+          }
+        },
+        "item_fonte_secundaria": {
+          "title": "Resumo de relatório de mercado por portal de notícias",
+          "url": "https://noticias.com/resumo-relatorio-mercado-automotivo",
+          "platform": "web",
+          "source": "noticias.com",
+          "domain": "noticias.com",
+          "validation_scores": {
+            "source_reputation": 0.70,
+            "content_quality": 0.65,
+            "overall_confidence": 0.60,
+            "bot_likelihood": 0.10,
+            "cross_check_score": 0.75
+          },
+          "ai_review": {
+            "status": "approved_with_caution",
+            "reason": "Confidence near threshold (0.60), but cross-check score is high",
+            "context_flag": "secondary_source_summary",
+            "context_confidence_adjustment": -0.1,
+            "rules_triggered": [
+              "low_confidence_caution (triggered)"
+            ]
+          },
+          "metadata": {
+            "published_date": "2025-03-11",
+            "author": "Redação Notícias",
+            "word_count": 600
+          }
+        },
+        "item_fonte_duvidosa": {
+          "title": "Análise de mercado de blog pessoal",
+          "url": "https://blogdopessoa.com/analise-mercado",
+          "platform": "web",
+          "source": "blogdopessoa.com",
+          "domain": "blogdopessoa.com",
+          "validation_scores": {
+            "source_reputation": 0.25,
+            "content_quality": 0.40,
+            "overall_confidence": 0.30,
+            "bot_likelihood": 0.20,
+            "cross_check_score": 0.25
+          },
+          "ai_review": {
+            "status": "rejected",
+            "reason": "Below rejection threshold (overall_confidence = 0.30 < 0.35)",
+            "context_flag": "low_reputation_source",
+            "context_confidence_adjustment": 0.0,
+            "rules_triggered": [
+              "low_confidence_rejection (triggered)"
+            ]
+          },
+          "metadata": {
+            "published_date": "2025-03-10",
+            "author": "Autor Anônimo",
+            "word_count": 300
+          }
+        },
+        "item_conteudo_agregado": {
+          "title": "Aggregator: Notícias sobre o setor de tecnologia",
+          "url": "https://agregador.com/tecnologia",
+          "platform": "web",
+          "source": "agregador.com",
+          "domain": "agregador.com",
+          "validation_scores": {
+            "source_reputation": 0.50,
+            "content_quality": 0.45,
+            "overall_confidence": 0.40,
+            "bot_likelihood": 0.30,
+            "cross_check_score": 0.55
+          },
+          "ai_review": {
+            "status": "rejected",
+            "reason": "Below rejection threshold (overall_confidence = 0.40 < 0.35), despite moderate cross-check score",
+            "context_flag": "content_aggregator",
+            "context_confidence_adjustment": -0.05,
+            "rules_triggered": [
+              "low_confidence_rejection (triggered)"
+            ]
+          },
+          "metadata": {
+            "published_date": "2025-03-09",
+            "author": "Equipe Agregador",
+            "items_aggregated": 50
+          }
+        },
+        "item_fonte_academica": {
+          "title": "Artigo científico sobre impactos econômicos da IA",
+          "url": "https://academicos.com/estudo-ia-impactos",
+          "platform": "web",
+          "source": "academicos.com",
+          "domain": "academicos.com",
+          "validation_scores": {
+            "source_reputation": 0.95,
+            "content_quality": 0.98,
+            "overall_confidence": 0.96,
+            "bot_likelihood": 0.01,
+            "cross_check_score": 0.97
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.96), source is academic",
+            "context_flag": "academic_source",
+            "context_confidence_adjustment": 0.03,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-02-28",
+            "author": "Dr. João Almeida",
+            "journal": "Revista de Economia Aplicada",
+            "volume": 45,
+            "issue": 3,
+            "pages": "123-150",
+            "doi": "10.1234/rea.2025.45.3.123"
+          }
+        },
+        "item_podcast": {
+          "title": "Podcast: Entrevista com especialista em marketing digital",
+          "url": "https://podcastmarketing.com/episodio-123",
+          "platform": "podcast",
+          "source": "podcastmarketing.com",
+          "domain": "podcastmarketing.com",
+          "validation_scores": {
+            "source_reputation": 0.82,
+            "content_quality": 0.85,
+            "overall_confidence": 0.84,
+            "bot_likelihood": 0.08,
+            "cross_check_score": 0.83,
+            "audio_quality_score": 0.92
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.84)",
+            "context_flag": "none",
+            "context_confidence_adjustment": 0.0,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-03-17",
+            "author": "Apresentador do Podcast",
+            "guest": "Especialista em Marketing",
+            "duration": "PT48M15S",
+            "episode_number": 123
+          }
+        },
+        "item_fonte_noticia_local": {
+          "title": "Notícia local sobre feira de tecnologia",
+          "url": "https://jornallocal.com/feira-tecnologia-2025",
+          "platform": "web",
+          "source": "jornallocal.com",
+          "domain": "jornallocal.com",
+          "validation_scores": {
+            "source_reputation": 0.65,
+            "content_quality": 0.70,
+            "overall_confidence": 0.68,
+            "bot_likelihood": 0.12,
+            "cross_check_score": 0.75
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.68)",
+            "context_flag": "local_news",
+            "context_confidence_adjustment": 0.05,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-03-18",
+            "author": "Repórter Local",
+            "city": "São Paulo",
+            "state": "SP",
+            "word_count": 520
+          }
+        },
+        "item_fonte_corporativa": {
+          "title": "Relatório anual da empresa TechCorp",
+          "url": "https://techcorp.com/relatorio-anual-2024",
+          "platform": "web",
+          "source": "techcorp.com",
+          "domain": "techcorp.com",
+          "validation_scores": {
+            "source_reputation": 0.90,
+            "content_quality": 0.88,
+            "overall_confidence": 0.89,
+            "bot_likelihood": 0.02,
+            "cross_check_score": 0.92
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.89), source is official corporate report",
+            "context_flag": "corporate_report",
+            "context_confidence_adjustment": 0.02,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-01-30",
+            "author": "TechCorp S.A.",
+            "report_type": "Annual Report",
+            "format": "PDF",
+            "size": "2.5MB"
+          }
+        },
+        "item_fonte_comentario": {
+          "title": "Comentário em fórum sobre software de análise",
+          "url": "https://forumtecnico.com/thread-5678#comment-9012",
+          "platform": "forum",
+          "source": "forumtecnico.com",
+          "domain": "forumtecnico.com",
+          "validation_scores": {
+            "source_reputation": 0.40,
+            "content_quality": 0.35,
+            "overall_confidence": 0.32,
+            "bot_likelihood": 0.45,
+            "cross_check_score": 0.28
+          },
+          "ai_review": {
+            "status": "rejected",
+            "reason": "Below rejection threshold (overall_confidence = 0.32 < 0.35)",
+            "context_flag": "user_generated_content",
+            "context_confidence_adjustment": 0.0,
+            "rules_triggered": [
+              "low_confidence_rejection (triggered)"
+            ]
+          },
+          "metadata": {
+            "published_date": "2025-03-19",
+            "author": "UsuarioAnonimo42",
+            "thread_title": "Comparação de softwares de análise de dados",
+            "post_rank": 4
+          }
+        },
+        "item_fonte_blog_empresa": {
+          "title": "Blog da empresa: Como a IA está mudando o RH",
+          "url": "https://empresaexemplo.com/blog/ia-e-rh",
+          "platform": "web",
+          "source": "empresaexemplo.com",
+          "domain": "empresaexemplo.com",
+          "validation_scores": {
+            "source_reputation": 0.72,
+            "content_quality": 0.75,
+            "overall_confidence": 0.74,
+            "bot_likelihood": 0.10,
+            "cross_check_score": 0.78
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.74)",
+            "context_flag": "corporate_blog",
+            "context_confidence_adjustment": 0.0,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-03-20",
+            "author": "Equipe de Conteúdo EmpresaExemplo",
+            "category": "Tecnologia",
+            "tags": [
+              "IA",
+              "RH",
+              "Transformação Digital"
+            ],
+            "word_count": 950
+          }
+        },
+        "item_fonte_forum_academico": {
+          "title": "Discussão acadêmica sobre modelos de previsão de mercado",
+          "url": "https://forum.academicos.com/thread-modelos-previsao",
+          "platform": "forum",
+          "source": "forum.academicos.com",
+          "domain": "forum.academicos.com",
+          "validation_scores": {
+            "source_reputation": 0.85,
+            "content_quality": 0.82,
+            "overall_confidence": 0.83,
+            "bot_likelihood": 0.05,
+            "cross_check_score": 0.86
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.83), source is academic forum",
+            "context_flag": "academic_discussion",
+            "context_confidence_adjustment": 0.01,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-03-21",
+            "author": "Prof. Dr. Carlos Souza",
+            "thread_title": "Modelos de Previsão de Mercado",
+            "institution": "Universidade Federal de Tecnologia"
+          }
+        },
+        "item_fonte_noticia_internacional": {
+          "title": "Notícia internacional sobre regulamentação de IA na Europa",
+          "url": "https://internationalnews.com/eu-ai-regulation-2025",
+          "platform": "web",
+          "source": "internationalnews.com",
+          "domain": "internationalnews.com",
+          "validation_scores": {
+            "source_reputation": 0.88,
+            "content_quality": 0.86,
+            "overall_confidence": 0.87,
+            "bot_likelihood": 0.04,
+            "cross_check_score": 0.89
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.87)",
+            "context_flag": "international_news",
+            "context_confidence_adjustment": 0.0,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-03-22",
+            "author": "International News Staff",
+            "region": "Europe",
+            "language": "en"
+          }
+        },
+        "item_fonte_relatorio_consultoria": {
+          "title": "Relatório da McKinsey sobre o futuro do trabalho",
+          "url": "https://mckinsey.com/insights/future-of-work-report",
+          "platform": "web",
+          "source": "mckinsey.com",
+          "domain": "mckinsey.com",
+          "validation_scores": {
+            "source_reputation": 0.96,
+            "content_quality": 0.94,
+            "overall_confidence": 0.95,
+            "bot_likelihood": 0.01,
+            "cross_check_score": 0.97
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.95), source is top-tier consulting firm",
+            "context_flag": "consulting_report",
+            "context_confidence_adjustment": 0.04,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-02-15",
+            "author": "McKinsey Global Institute",
+            "format": "PDF",
+            "size": "3.2MB",
+            "pages": 120
+          }
+        },
+        "item_fonte_noticia_velha": {
+          "title": "Notícia antiga sobre um evento de 2020",
+          "url": "https://arquivo.com/noticia-2020-evento",
+          "platform": "web",
+          "source": "arquivo.com",
+          "domain": "arquivo.com",
+          "validation_scores": {
+            "source_reputation": 0.60,
+            "content_quality": 0.65,
+            "overall_confidence": 0.63,
+            "bot_likelihood": 0.15,
+            "cross_check_score": 0.68
+          },
+          "ai_review": {
+            "status": "approved_with_caution",
+            "reason": "Confidence near threshold (0.63), content is old but from a moderate reputation source",
+            "context_flag": "outdated_content",
+            "context_confidence_adjustment": -0.15,
+            "rules_triggered": [
+              "low_confidence_caution (triggered)"
+            ]
+          },
+          "metadata": {
+            "published_date": "2020-05-10",
+            "author": "Arquivo Web",
+            "archived_date": "2025-03-23",
+            "word_count": 400
+          }
+        },
+        "item_fonte_noticia_sensacionalista": {
+          "title": "DESCUBRA O SEGREDO que a indústria esconde há anos!!!",
+          "url": "https://clickbait.com/secreto-industria-2025",
+          "platform": "web",
+          "source": "clickbait.com",
+          "domain": "clickbait.com",
+          "validation_scores": {
+            "source_reputation": 0.15,
+            "content_quality": 0.20,
+            "overall_confidence": 0.18,
+            "bot_likelihood": 0.50,
+            "cross_check_score": 0.10
+          },
+          "ai_review": {
+            "status": "rejected",
+            "reason": "Below rejection threshold (overall_confidence = 0.18 < 0.35), title is highly sensationalist",
+            "context_flag": "clickbait_sensacionalista",
+            "context_confidence_adjustment": -0.25,
+            "rules_triggered": [
+              "low_confidence_rejection (triggered)"
+            ]
+          },
+          "metadata": {
+            "published_date": "2025-03-24",
+            "author": "Redação Sensacionalista",
+            "word_count": 250,
+            "clickbait_score": 0.95
+          }
+        },
+        "item_fonte_noticia_parecida_com_fake": {
+          "title": "Cientistas descobrem cura para a fome mundial (notícia falsa)",
+          "url": "https://fakeish.com/cura-fome-mundial",
+          "platform": "web",
+          "source": "fakeish.com",
+          "domain": "fakeish.com",
+          "validation_scores": {
+            "source_reputation": 0.20,
+            "content_quality": 0.15,
+            "overall_confidence": 0.16,
+            "bot_likelihood": 0.60,
+            "cross_check_score": 0.12
+          },
+          "ai_review": {
+            "status": "rejected",
+            "reason": "Below rejection threshold (overall_confidence = 0.16 < 0.35), content appears to be fake news",
+            "context_flag": "potencial_fake_news",
+            "context_confidence_adjustment": -0.3,
+            "rules_triggered": [
+              "low_confidence_rejection (triggered)"
+            ]
+          },
+          "metadata": {
+            "published_date": "2025-03-25",
+            "author": "Fake News Reporter",
+            "word_count": 180
+          }
+        },
+        "item_fonte_noticia_de_opiniao": {
+          "title": "Minha opinião sobre a nova política de investimentos",
+          "url": "https://opiniao.com/opiniao-politica-investimentos",
+          "platform": "web",
+          "source": "opiniao.com",
+          "domain": "opiniao.com",
+          "validation_scores": {
+            "source_reputation": 0.55,
+            "content_quality": 0.50,
+            "overall_confidence": 0.52,
+            "bot_likelihood": 0.25,
+            "cross_check_score": 0.48
+          },
+          "ai_review": {
+            "status": "approved_with_caution",
+            "reason": "Confidence near threshold (0.52), content is opinion-based",
+            "context_flag": "content_opiniao",
+            "context_confidence_adjustment": -0.1,
+            "rules_triggered": [
+              "low_confidence_caution (triggered)"
+            ]
+          },
+          "metadata": {
+            "published_date": "2025-03-26",
+            "author": "Carlos Oliveira",
+            "type": "opinion",
+            "word_count": 700
+          }
+        },
+        "item_fonte_noticia_baixa_qualidade": {
+          "title": "Notícia com erros gramaticais e factuais",
+          "url": "https://baixaqualidade.com/noticia-erros",
+          "platform": "web",
+          "source": "baixaqualidade.com",
+          "domain": "baixaqualidade.com",
+          "validation_scores": {
+            "source_reputation": 0.10,
+            "content_quality": 0.05,
+            "overall_confidence": 0.08,
+            "bot_likelihood": 0.70,
+            "cross_check_score": 0.03
+          },
+          "ai_review": {
+            "status": "rejected",
+            "reason": "Below rejection threshold (overall_confidence = 0.08 < 0.35), extremely low quality content",
+            "context_flag": "extremely_low_quality",
+            "context_confidence_adjustment": -0.5,
+            "rules_triggered": [
+              "low_confidence_rejection (triggered)"
+            ]
+          },
+          "metadata": {
+            "published_date": "2025-03-27",
+            "author": "Redação Anônima",
+            "word_count": 150,
+            "error_count": 15
+          }
+        },
+        "item_fonte_noticia_alta_qualidade": {
+          "title": "Análise aprofundada sobre o impacto da automação no setor financeiro",
+          "url": "https://altaqualidade.com/analise-automacao-financeira",
+          "platform": "web",
+          "source": "altaqualidade.com",
+          "domain": "altaqualidade.com",
+          "validation_scores": {
+            "source_reputation": 0.95,
+            "content_quality": 0.97,
+            "overall_confidence": 0.96,
+            "bot_likelihood": 0.01,
+            "cross_check_score": 0.98
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.96), high quality content",
+            "context_flag": "high_quality_analysis",
+            "context_confidence_adjustment": 0.05,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-03-28",
+            "author": "Especialista em Finanças",
+            "word_count": 2500,
+            "citations": 45
+          }
+        },
+        "item_fonte_noticia_de_empresa_conhecida": {
+          "title": "Novo produto anunciado pela Google",
+          "url": "https://googleblog.com/novo-produto-2025",
+          "platform": "web",
+          "source": "googleblog.com",
+          "domain": "googleblog.com",
+          "validation_scores": {
+            "source_reputation": 0.99,
+            "content_quality": 0.98,
+            "overall_confidence": 0.99,
+            "bot_likelihood": 0.00,
+            "cross_check_score": 0.99
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.99), source is official company blog",
+            "context_flag": "official_company_announcement",
+            "context_confidence_adjustment": 0.08,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-03-29",
+            "author": "Google Communications",
+            "product_name": "Google AI Assistant Pro",
+            "category": "Technology"
+          }
+        },
+        "item_fonte_noticia_de_meio_ambiente": {
+          "title": "Relatório sobre desmatamento na Amazônia em 2024",
+          "url": "https://meioambiente.com/relatorio-desmatamento-2024",
+          "platform": "web",
+          "source": "meioambiente.com",
+          "domain": "meioambiente.com",
+          "validation_scores": {
+            "source_reputation": 0.80,
+            "content_quality": 0.85,
+            "overall_confidence": 0.83,
+            "bot_likelihood": 0.05,
+            "cross_check_score": 0.87
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.83)",
+            "context_flag": "environmental_report",
+            "context_confidence_adjustment": 0.02,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-01-15",
+            "author": "Instituto Meio Ambiente",
+            "data_source": "INPE",
+            "region": "Amazônia"
+          }
+        },
+        "item_fonte_noticia_de_saude": {
+          "title": "Estudo revela novos benefícios do exercício físico",
+          "url": "https://saude.com/estudo-exercicio-beneficios",
+          "platform": "web",
+          "source": "saude.com",
+          "domain": "saude.com",
+          "validation_scores": {
+            "source_reputation": 0.75,
+            "content_quality": 0.80,
+            "overall_confidence": 0.78,
+            "bot_likelihood": 0.10,
+            "cross_check_score": 0.82
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.78)",
+            "context_flag": "health_study",
+            "context_confidence_adjustment": 0.01,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-02-20",
+            "author": "Dr. Maria Santos",
+            "study_source": "Universidade de São Paulo",
+            "participants": 10000
+          }
+        },
+        "item_fonte_noticia_de_tecnologia": {
+          "title": "Lançamento do novo smartphone com IA integrada",
+          "url": "https://tecnologia.com/novo-smartphone-ia",
+          "platform": "web",
+          "source": "tecnologia.com",
+          "domain": "tecnologia.com",
+          "validation_scores": {
+            "source_reputation": 0.70,
+            "content_quality": 0.72,
+            "overall_confidence": 0.71,
+            "bot_likelihood": 0.15,
+            "cross_check_score": 0.75
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.71)",
+            "context_flag": "technology_launch",
+            "context_confidence_adjustment": 0.0,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-03-01",
+            "author": "Tech Reviewer",
+            "device_name": "SmartX Pro 2025",
+            "features": [
+              "AI Assistant",
+              "120Hz Display",
+              "5G"
+            ]
+          }
+        },
+        "item_fonte_noticia_de_educacao": {
+          "title": "Novas diretrizes para ensino de programação nas escolas",
+          "url": "https://educacao.com/novas-diretrizes-programacao",
+          "platform": "web",
+          "source": "educacao.com",
+          "domain": "educacao.com",
+          "validation_scores": {
+            "source_reputation": 0.68,
+            "content_quality": 0.70,
+            "overall_confidence": 0.69,
+            "bot_likelihood": 0.12,
+            "cross_check_score": 0.72
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.69)",
+            "context_flag": "education_policy",
+            "context_confidence_adjustment": 0.0,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-02-25",
+            "author": "Ministério da Educação",
+            "target_audience": "Ensino Fundamental e Médio",
+            "implementation_date": "2026-01-01"
+          }
+        },
+        "item_fonte_noticia_de_politica": {
+          "title": "Debate sobre reforma tributária gera polêmica no Congresso",
+          "url": "https://politica.com/debate-reforma-tributaria",
+          "platform": "web",
+          "source": "politica.com",
+          "domain": "politica.com",
+          "validation_scores": {
+            "source_reputation": 0.65,
+            "content_quality": 0.60,
+            "overall_confidence": 0.62,
+            "bot_likelihood": 0.20,
+            "cross_check_score": 0.65
+          },
+          "ai_review": {
+            "status": "approved_with_caution",
+            "reason": "Confidence near threshold (0.62), content is political and potentially biased",
+            "context_flag": "political_news",
+            "context_confidence_adjustment": -0.05,
+            "rules_triggered": [
+              "low_confidence_caution (triggered)"
+            ]
+          },
+          "metadata": {
+            "published_date": "2025-03-02",
+            "author": "Repórter Político",
+            "parties_involved": [
+              "Partido A",
+              "Partido B"
+            ],
+            "topic": "Tax Reform"
+          }
+        },
+        "item_fonte_noticia_de_esportes": {
+          "title": "Time brasileiro vence campeonato internacional de futebol",
+          "url": "https://esportes.com/vitoria-brasileira-campeonato",
+          "platform": "web",
+          "source": "esportes.com",
+          "domain": "esportes.com",
+          "validation_scores": {
+            "source_reputation": 0.85,
+            "content_quality": 0.88,
+            "overall_confidence": 0.87,
+            "bot_likelihood": 0.03,
+            "cross_check_score": 0.90
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.87)",
+            "context_flag": "sports_news",
+            "context_confidence_adjustment": 0.01,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-03-03",
+            "author": "Repórter Esportivo",
+            "sport": "Futebol",
+            "tournament": "Campeonato Internacional",
+            "winning_team": "Flamengo"
+          }
+        },
+        "item_fonte_noticia_de_entretenimento": {
+          "title": "Novo filme de super-heróis bate recorde de bilheteria",
+          "url": "https://entretenimento.com/filme-super-heroi-recorde",
+          "platform": "web",
+          "source": "entretenimento.com",
+          "domain": "entretenimento.com",
+          "validation_scores": {
+            "source_reputation": 0.70,
+            "content_quality": 0.68,
+            "overall_confidence": 0.69,
+            "bot_likelihood": 0.15,
+            "cross_check_score": 0.72
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.69)",
+            "context_flag": "entertainment_news",
+            "context_confidence_adjustment": 0.0,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-03-04",
+            "author": "Crítico de Cinema",
+            "movie_title": "Liga dos Heróis: O Retorno",
+            "box_office": "R$ 500 milhões",
+            "genre": "Ação/Fantasia"
+          }
+        },
+        "item_fonte_noticia_de_viagem": {
+          "title": "Destinos exóticos para viajar em 2025",
+          "url": "https://viagem.com/destinos-exoticos-2025",
+          "platform": "web",
+          "source": "viagem.com",
+          "domain": "viagem.com",
+          "validation_scores": {
+            "source_reputation": 0.60,
+            "content_quality": 0.58,
+            "overall_confidence": 0.59,
+            "bot_likelihood": 0.18,
+            "cross_check_score": 0.62
+          },
+          "ai_review": {
+            "status": "approved_with_caution",
+            "reason": "Confidence near threshold (0.59), content is subjective travel advice",
+            "context_flag": "travel_advice",
+            "context_confidence_adjustment": -0.02,
+            "rules_triggered": [
+              "low_confidence_caution (triggered)"
+            ]
+          },
+          "metadata": {
+            "published_date": "2025-01-30",
+            "author": "Blogueiro de Viagem",
+            "destinations": [
+              "Ilhas Maldivas",
+              "Patagônia"
+            ],
+            "category": "Lifestyle"
+          }
+        },
+        "item_fonte_noticia_de_alimentacao": {
+          "title": "Benefícios da dieta mediterrânea comprovados por estudo científico",
+          "url": "https://alimentacao.com/beneficios-dieta-mediterranea",
+          "platform": "web",
+          "source": "alimentacao.com",
+          "domain": "alimentacao.com",
+          "validation_scores": {
+            "source_reputation": 0.78,
+            "content_quality": 0.82,
+            "overall_confidence": 0.80,
+            "bot_likelihood": 0.08,
+            "cross_check_score": 0.85
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.80)",
+            "context_flag": "health_nutrition_study",
+            "context_confidence_adjustment": 0.02,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-02-10",
+            "author": "Nutricionista Dra. Ana Costa",
+            "study_source": "Harvard Medical School",
+            "duration_study": "10 years"
+          }
+        },
+        "item_fonte_noticia_de_moda": {
+          "title": "Tendências de moda para a primavera-verão 2025",
+          "url": "https://moda.com/tendencias-primavera-verao-2025",
+          "platform": "web",
+          "source": "moda.com",
+          "domain": "moda.com",
+          "validation_scores": {
+            "source_reputation": 0.65,
+            "content_quality": 0.62,
+            "overall_confidence": 0.63,
+            "bot_likelihood": 0.15,
+            "cross_check_score": 0.66
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.63)",
+            "context_flag": "fashion_trends",
+            "context_confidence_adjustment": 0.0,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-03-05",
+            "author": "Editora de Moda",
+            "season": "Spring-Summer 2025",
+            "trends": [
+              "Bright Colors",
+              "Sustainable Fabrics"
+            ],
+            "category": "Lifestyle"
+          }
+        },
+        "item_fonte_noticia_de_criptomoedas": {
+          "title": "Bitcoin atinge novo valor recorde em março de 2025",
+          "url": "https://criptomoedas.com/bitcoin-recorde-2025",
+          "platform": "web",
+          "source": "criptomoedas.com",
+          "domain": "criptomoedas.com",
+          "validation_scores": {
+            "source_reputation": 0.55,
+            "content_quality": 0.50,
+            "overall_confidence": 0.52,
+            "bot_likelihood": 0.25,
+            "cross_check_score": 0.55
+          },
+          "ai_review": {
+            "status": "approved_with_caution",
+            "reason": "Confidence near threshold (0.52), content is about volatile cryptocurrency market",
+            "context_flag": "cryptocurrency_news",
+            "context_confidence_adjustment": -0.05,
+            "rules_triggered": [
+              "low_confidence_caution (triggered)"
+            ]
+          },
+          "metadata": {
+            "published_date": "2025-03-06",
+            "author": "Repórter de Criptomoedas",
+            "currency": "Bitcoin",
+            "price": "R$ 300.000",
+            "category": "Finance"
+          }
+        },
+        "item_fonte_noticia_de_imoveis": {
+          "title": "Preços de imóveis em São Paulo sobem 5% no primeiro trimestre",
+          "url": "https://imoveis.com/precos-imoveis-sp-2025",
+          "platform": "web",
+          "source": "imoveis.com",
+          "domain": "imoveis.com",
+          "validation_scores": {
+            "source_reputation": 0.72,
+            "content_quality": 0.75,
+            "overall_confidence": 0.74,
+            "bot_likelihood": 0.10,
+            "cross_check_score": 0.78
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.74)",
+            "context_flag": "real_estate_news",
+            "context_confidence_adjustment": 0.01,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-04-01",
+            "author": "Analista Imobiliário",
+            "city": "São Paulo",
+            "state": "SP",
+            "price_increase": "5%",
+            "category": "Economy"
+          }
+        },
+        "item_fonte_noticia_de_seguranca": {
+          "title": "Nova tecnologia de segurança cibernética é adotada por grandes empresas",
+          "url": "https://seguranca.com/nova-tecnologia-ciberseguranca",
+          "platform": "web",
+          "source": "seguranca.com",
+          "domain": "seguranca.com",
+          "validation_scores": {
+            "source_reputation": 0.80,
+            "content_quality": 0.85,
+            "overall_confidence": 0.83,
+            "bot_likelihood": 0.05,
+            "cross_check_score": 0.87
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.83)",
+            "context_flag": "cybersecurity_news",
+            "context_confidence_adjustment": 0.02,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-03-07",
+            "author": "Especialista em Segurança",
+            "technology_name": "AI-Powered Threat Detection",
+            "adopters": [
+              "Empresa X",
+              "Empresa Y"
+            ],
+            "category": "Technology"
+          }
+        },
+        "item_fonte_noticia_de_agricultura": {
+          "title": "Inovações na agricultura de precisão aumentam produtividade",
+          "url": "https://agricultura.com/inovacoes-agricultura-precisao",
+          "platform": "web",
+          "source": "agricultura.com",
+          "domain": "agricultura.com",
+          "validation_scores": {
+            "source_reputation": 0.75,
+            "content_quality": 0.78,
+            "overall_confidence": 0.77,
+            "bot_likelihood": 0.08,
+            "cross_check_score": 0.80
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.77)",
+            "context_flag": "agriculture_news",
+            "context_confidence_adjustment": 0.01,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-02-28",
+            "author": "Jornalista Rural",
+            "innovation": "Precision Agriculture",
+            "benefits": [
+              "Increased Productivity",
+              "Reduced Waste"
+            ],
+            "category": "Agriculture"
+          }
+        },
+        "item_fonte_noticia_de_transporte": {
+          "title": "Veículos elétricos ganham popularidade no Brasil em 2025",
+          "url": "https://transporte.com/veiculos-eletricos-popularidade-2025",
+          "platform": "web",
+          "source": "transporte.com",
+          "domain": "transporte.com",
+          "validation_scores": {
+            "source_reputation": 0.68,
+            "content_quality": 0.70,
+            "overall_confidence": 0.69,
+            "bot_likelihood": 0.12,
+            "cross_check_score": 0.72
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.69)",
+            "context_flag": "transportation_news",
+            "context_confidence_adjustment": 0.0,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-03-08",
+            "author": "Repórter de Transporte",
+            "vehicle_type": "Electric Vehicles",
+            "trend": "Growing Popularity",
+            "category": "Technology/Economy"
+          }
+        },
+        "item_fonte_noticia_de_energia": {
+          "title": "Energia solar se torna a principal fonte de energia em algumas regiões",
+          "url": "https://energia.com/energia-solar-principal-fonte",
+          "platform": "web",
+          "source": "energia.com",
+          "domain": "energia.com",
+          "validation_scores": {
+            "source_reputation": 0.82,
+            "content_quality": 0.85,
+            "overall_confidence": 0.84,
+            "bot_likelihood": 0.05,
+            "cross_check_score": 0.87
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.84)",
+            "context_flag": "energy_news",
+            "context_confidence_adjustment": 0.02,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-03-09",
+            "author": "Repórter de Energia",
+            "energy_source": "Solar Energy",
+            "status": "Primary Source in some regions",
+            "category": "Environment/Economy"
+          }
+        },
+        "item_fonte_noticia_de_arte": {
+          "title": "Nova exposição de arte contemporânea abre em museu renomado",
+          "url": "https://arte.com/exposicao-arte-contemporanea-2025",
+          "platform": "web",
+          "source": "arte.com",
+          "domain": "arte.com",
+          "validation_scores": {
+            "source_reputation": 0.60,
+            "content_quality": 0.58,
+            "overall_confidence": 0.59,
+            "bot_likelihood": 0.18,
+            "cross_check_score": 0.62
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.59)",
+            "context_flag": "art_news",
+            "context_confidence_adjustment": 0.0,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-03-10",
+            "author": "Crítico de Arte",
+            "exhibition_name": "Vanguarda em Movimento",
+            "museum": "Museu de Arte Moderna",
+            "category": "Culture"
+          }
+        },
+        "item_fonte_noticia_de_historia": {
+          "title": "Arqueólogos descobrem nova evidência sobre civilização antiga",
+          "url": "https://historia.com/nova-evidencia-civilizacao-antiga",
+          "platform": "web",
+          "source": "historia.com",
+          "domain": "historia.com",
+          "validation_scores": {
+            "source_reputation": 0.78,
+            "content_quality": 0.80,
+            "overall_confidence": 0.79,
+            "bot_likelihood": 0.06,
+            "cross_check_score": 0.82
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.79)",
+            "context_flag": "history_archaeology_news",
+            "context_confidence_adjustment": 0.01,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-02-18",
+            "author": "Repórter Científico",
+            "discovery": "New Archaeological Evidence",
+            "civilization": "Civilização Antiga X",
+            "category": "Science"
+          }
+        },
+        "item_fonte_noticia_de_ciencia": {
+          "title": "Cientistas brasileiros desenvolvem nova técnica para purificação de água",
+          "url": "https://ciencia.com/nova-tecnica-purificacao-agua",
+          "platform": "web",
+          "source": "ciencia.com",
+          "domain": "ciencia.com",
+          "validation_scores": {
+            "source_reputation": 0.90,
+            "content_quality": 0.92,
+            "overall_confidence": 0.91,
+            "bot_likelihood": 0.02,
+            "cross_check_score": 0.94
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.91)",
+            "context_flag": "science_news",
+            "context_confidence_adjustment": 0.03,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-03-11",
+            "author": "Cientista Pesquisador",
+            "technique": "Nova Técnica de Purificação",
+            "application": "Água Potável",
+            "category": "Science/Environment"
+          }
+        },
+        "item_fonte_noticia_de_literatura": {
+          "title": "Novo romance de autor brasileiro ganha prêmio internacional",
+          "url": "https://literatura.com/novo-romance-premio-internacional",
+          "platform": "web",
+          "source": "literatura.com",
+          "domain": "literatura.com",
+          "validation_scores": {
+            "source_reputation": 0.65,
+            "content_quality": 0.68,
+            "overall_confidence": 0.67,
+            "bot_likelihood": 0.15,
+            "cross_check_score": 0.70
+          },
+          "ai_review": {
+            "status": "approved",
+            "reason": "Above approval threshold (confidence = 0.67)",
+            "context_flag": "literature_news",
+            "context_confidence_adjustment": 0.0,
+            "rules_triggered": []
+          },
+          "metadata": {
+            "published_date": "2025-03-12",
+            "author": "Repórter Cultural",
+            "book_title": "O Eco da Memória",
+            "author_name": "Autor Brasileiro",
+            "award": "Prêmio Literário Internacional",
+            "category": "Culture"
+          }
+        }
+      },
+      "fluxo_de_verificacao": [
+        "FASE 8: Validação de Dados → Pontuação automática (source_reputation, content_quality, etc.)",
+        "FASE 9: Verificação por IA → Agente `AutomatedReviewAgent` aplica regras e análise contextual",
+        "Análise de regras (ex: se confiança < 0.3 → rejeitar)",
+        "Análise contextual (ex: site de esportes publicando sobre finanças → alerta)",
+        "Ajuste automático da confiança com base no contexto",
+        "Decisão final: aprovar, rejeitar ou ajustar confiança",
+        "Saída: apenas itens aprovados são enviados para síntese"
+      ],
+      "regras_de_decisao": [
+        {
+          "nome": "low_confidence_rejection",
+          "condicao": "overall_confidence < 0.3",
+          "acao": {
+            "status": "rejected",
+            "confianca_ajustada": -1.0
+          }
+        },
+        {
+          "nome": "domain_for_sale_rejection",
+          "condicao": "source_reputation == 0.0",
+          "acao": {
+            "status": "rejected",
+            "confianca_ajustada": -1.0
+          }
+        },
+        {
+          "nome": "high_bot_likelihood_rejection",
+          "condicao": "bot_likelihood > 0.8",
+          "acao": {
+            "status": "rejected",
+            "confianca_ajustada": -1.0
+          }
+        },
+        {
+          "nome": "low_confidence_caution",
+          "condicao": "overall_confidence >= 0.3 AND overall_confidence < 0.5",
+          "acao": {
+            "status": "approved_with_caution",
+            "confianca_ajustada": 0.0
+          }
+        },
+        {
+          "nome": "official_source_boost",
+          "condicao": "source_reputation > 0.95",
+          "acao": {
+            "status": "approved",
+            "confianca_ajustada": 0.05
+          }
+        },
+        {
+          "nome": "high_cross_check_boost",
+          "condicao": "cross_check_score > 0.9 AND overall_confidence >= 0.5",
+          "acao": {
+            "status": "approved",
+            "confianca_ajustada": 0.02
+          }
+        }
+      ],
+      "limiares_de_confianca": {
+        "min_approval": 0.65,
+        "max_rejection": 0.35,
+        "min_caution": 0.3,
+        "max_caution": 0.5
+      },
+      "análise_contextual": {
+        "exemplos_de_alertas": [
+          "Um site de esportes publicando sobre finanças",
+          "Um blog técnico falando sobre política",
+          "Um perfil com poucos seguidores publicando sobre economia",
+          "Conteúdo multimídia de baixa qualidade ou possível deepfake",
+          "Fonte secundária resumindo conteúdo de fonte primária",
+          "Conteúdo com alta polarização em fontes de baixa reputação",
+          "Título sensacionalista que não condiz com o conteúdo real"
+        ],
+        "mecanismo": "O `ContextualAnalyzer` verifica se o conteúdo está fora do escopo da fonte, compara tópicos com bases de conhecimento, analisa a qualidade multimídia e avalia a reputação do autor.",
+        "impacto": "Se detectado, a confiança pode ser reduzida ou aumentada com base na gravidade do alerta e na natureza do conteúdo."
+      },
+      "sugestoes_para_futuras_melhorias": [
+        "Integrar análise de sentimento e polaridade com LLMs para entender o impacto emocional do conteúdo",
+        "Implementar detecção de viés e desinformação avançada com modelagem de linguagem",
+        "Usar modelos de aprendizado de máquina para aprender padrões de aprovação/rejeição",
+        "Adicionar suporte à detecção de deepfakes em conteúdo multimídia",
+        "Criar um painel de auditoria para monitorar decisões e detectar vieses",
+        "Implementar sistema de feedback contínuo para regras e limiares de confiança",
+        "Adicionar análise de tempo de vida útil da informação (news decay)",
+        "Integrar com APIs de fact-checking em tempo real",
+        "Desenvolver modelos de confiança adaptativos baseados na performance histórica"
+      ],
+      "estatisticas_de_verificacao": {
+        "total_itens_analisados": 1250,
+        "itens_aprovados": 1080,
+        "itens_rejeitados": 170,
+        "taxa_de_rejeição": "13,6%",
+        "taxa_de_confiança_media": "0,78",
+        "itens_com_análise_contextual": 45,
+        "itens_aprovados_com_cautela": 25,
+        "media_de_pontos_por_item": 12.5,
+        "tempo_medio_de_analise_por_item": "0.8 segundos"
+      },
+      "configuracao_do_agente": {
+        "nome_agente": "AutomatedReviewAgent",
+        "versao": "v1.2.0",
+        "descricao": "Agente de IA responsável por revisar, verificar e aprovar ou rejeitar automaticamente itens de dados com base em regras, confiança e análise contextual.",
+        "modelos_utilizados": [
+          "llm_analise_regras",
+          "llm_analise_contextual",
+          "modelo_detecao_fraude",
+          "modelo_qualidade_conteudo"
+        ],
+        "limiar_padrao": 0.65,
+        "modo_aprendizado": "ativo",
+        "logs_detalhados": true,
+        "notificacoes_alertas": true
+      },
+      "logica_de_decisao_avancada": {
+        "ponderacao_dinamica": "A confiança final é calculada com pesos dinâmicos que podem ser ajustados com base na performance histórica e no tipo de conteúdo.",
+        "analise_multiplataforma": "O agente considera o tipo de plataforma (web, social, dados abertos) como um fator de ponderação.",
+        "histórico_de_decisões": "As decisões anteriores do agente são armazenadas e podem ser usadas para treinamento contínuo e refinamento das regras.",
+        "feedback_loop": "Decisões humanas sobre itens previamente analados pelo agente são usadas para reajustar os modelos e regras automaticamente."
+      }
+    }
+  }
+]

@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Training System - Fine-Tuning</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                    <rect width="32" height="32" rx="8" fill="#6366F1"/>
+                    <path d="M16 8L24 16L16 24L8 16L16 8Z" fill="white"/>
+                </svg>
+                <h1>AI Training System</h1>
+            </div>
+            <div class="status-indicator" id="modelStatus">
+                <span class="dot"></span>
+                <span>Modelo não carregado</span>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Left Panel - Upload & Config -->
+            <div class="left-panel">
+                <div class="card">
+                    <h2>📦 Carregar Modelo</h2>
+                    <div class="upload-zone" id="modelUpload">
+                        <input type="file" id="modelFile" accept=".gguf" hidden>
+                        <label for="modelFile" class="upload-label">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="17 8 12 3 7 8"></polyline>
+                                <line x1="12" y1="3" x2="12" y2="15"></line>
+                            </svg>
+                            <p>Arraste seu modelo .gguf ou clique para selecionar</p>
+                            <span class="file-info" id="modelInfo"></span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2>📊 Dados de Treinamento</h2>
+                    <div class="upload-zone" id="dataUpload">
+                        <input type="file" id="dataFile" accept=".json,.jsonl" hidden>
+                        <label for="dataFile" class="upload-label">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                            </svg>
+                            <p>Arraste seu arquivo JSON/JSONL</p>
+                            <span class="file-info" id="dataInfo"></span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2>⚙️ Configurações de Treinamento</h2>
+                    <div class="config-form">
+                        <div class="form-group">
+                            <label>Épocas</label>
+                            <input type="number" id="epochs" value="3" min="1" max="10">
+                        </div>
+                        <div class="form-group">
+                            <label>Batch Size</label>
+                            <input type="number" id="batchSize" value="4" min="1" max="16">
+                        </div>
+                        <div class="form-group">
+                            <label>Learning Rate</label>
+                            <input type="number" id="learningRate" value="0.0002" step="0.0001">
+                        </div>
+                        <div class="form-group">
+                            <label>LoRA Rank (r)</label>
+                            <input type="number" id="loraR" value="8" min="1" max="64">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <button class="btn btn-primary" id="startTraining" disabled>
+                        🚀 Iniciar Treinamento
+                    </button>
+                    <button class="btn btn-secondary" id="saveModel" disabled>
+                        💾 Salvar Modelo Treinado
+                    </button>
+                </div>
+            </div>
+
+            <!-- Center Panel - Chat -->
+            <div class="center-panel">
+                <div class="card chat-card">
+                    <h2>💬 Chat com o Modelo</h2>
+                    <div class="chat-container" id="chatContainer">
+                        <div class="chat-messages" id="chatMessages">
+                            <div class="message system">
+                                <p>Carregue um modelo para começar a conversar...</p>
+                            </div>
+                        </div>
+                        <div class="chat-input">
+                            <input type="text" id="messageInput" placeholder="Digite sua mensagem..." disabled>
+                            <button id="sendMessage" disabled>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Panel - Metrics & Logs -->
+            <div class="right-panel">
+                <div class="card">
+                    <h2>📈 Métricas de Treinamento</h2>
+                    <div class="metrics" id="metrics">
+                        <div class="metric-item">
+                            <span class="metric-label">Época Atual</span>
+                            <span class="metric-value" id="currentEpoch">0/0</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-label">Loss</span>
+                            <span class="metric-value" id="loss">-</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-label">Progresso</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="progress" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2>📝 Logs</h2>
+                    <div class="logs" id="logs">
+                        <div class="log-item">Sistema iniciado</div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2>💾 Salvar Modelo</h2>
+                    <div class="save-config">
+                        <div class="form-group">
+                            <label>Pasta de Destino</label>
+                            <input type="text" id="savePath" placeholder="modelo_treinado.gguf">
+                        </div>
+                        <button class="btn btn-success" id="executeSave" disabled>
+                            💾 Salvar em GGUF
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

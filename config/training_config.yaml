@@ -1,0 +1,193 @@
+# Configuração do Sistema de Treinamento de IA
+# Baseado no sistema ARQV30 Enhanced v3.0
+
+# Caminhos dos diretórios
+paths:
+  model_dir: "modelos"           # Coloque seu modelo .gguf aqui
+  data_dir: "dados"              # Coloque seus dados de treinamento aqui
+  checkpoint_dir: "checkpoints"  # Checkpoints durante treinamento
+  output_dir: "resultados"       # Modelo final treinado
+
+# Configurações do modelo
+model:
+  type: "gguf"                   # Tipo de modelo (gguf, huggingface)
+  max_length: 2048               # Comprimento máximo de sequência
+  quantization: "4bit"           # Quantização (4bit, 8bit, none)
+  base_model: "TinyLlama/TinyLlama-1.1B-Chat-v1.0"  # Modelo base se GGUF não disponível
+
+# Configurações de treinamento
+training:
+  epochs: 3                      # Número de épocas
+  batch_size: 4                  # Tamanho do batch por dispositivo
+  learning_rate: 0.0002          # Taxa de aprendizado (2e-4)
+  warmup_steps: 100              # Passos de warmup
+  gradient_accumulation_steps: 4 # Acumulação de gradientes
+  save_steps: 500                # Salvar checkpoint a cada N passos
+  logging_steps: 10              # Log a cada N passos
+  max_steps: -1                  # Máximo de passos (-1 = usar epochs)
+  weight_decay: 0.01             # Decaimento de peso
+  max_grad_norm: 1.0             # Norma máxima do gradiente
+
+# Configurações LoRA (Low-Rank Adaptation)
+lora:
+  r: 8                           # Rank da decomposição LoRA
+  lora_alpha: 32                 # Alpha para escalonamento LoRA
+  lora_dropout: 0.1              # Dropout LoRA
+  target_modules:                # Módulos alvo para LoRA
+    - "q_proj"
+    - "v_proj"
+    - "k_proj"
+    - "o_proj"
+  bias: "none"                   # Configuração de bias
+  task_type: "CAUSAL_LM"         # Tipo de tarefa
+
+# Configurações de otimização
+optimization:
+  optimizer: "paged_adamw_8bit"  # Otimizador
+  scheduler: "cosine"            # Scheduler de learning rate
+  fp16: true                     # Usar precisão mista FP16
+  bf16: false                    # Usar BF16 (se disponível)
+  gradient_checkpointing: true   # Usar gradient checkpointing
+
+# Configurações de dados
+data:
+  train_split: 0.9               # Proporção de dados para treino
+  validation_split: 0.1          # Proporção de dados para validação
+  shuffle: true                  # Embaralhar dados
+  seed: 42                       # Seed para reprodutibilidade
+  preprocessing:
+    remove_duplicates: true      # Remover duplicatas
+    min_length: 10               # Comprimento mínimo de texto
+    max_length: 2048             # Comprimento máximo de texto
+
+# Configurações de avaliação
+evaluation:
+  strategy: "steps"              # Estratégia de avaliação (steps, epoch)
+  eval_steps: 500                # Avaliar a cada N passos
+  save_best_model: true          # Salvar melhor modelo
+  metric_for_best_model: "loss"  # Métrica para melhor modelo
+  greater_is_better: false       # Maior é melhor para a métrica
+
+# Configurações de logging
+logging:
+  level: "INFO"                  # Nível de log (DEBUG, INFO, WARNING, ERROR)
+  log_file: "logs/training.log"  # Arquivo de log
+  tensorboard: false             # Usar TensorBoard
+  wandb: false                   # Usar Weights & Biases
+
+# Configurações de hardware
+hardware:
+  device: "auto"                 # Dispositivo (auto, cuda, cpu)
+  num_gpus: 1                    # Número de GPUs
+  mixed_precision: true          # Usar precisão mista
+  dataloader_num_workers: 4      # Workers para dataloader
+
+# Configurações específicas do sistema ARQV30
+arqv30_integration:
+  enabled: true
+  services:
+    # Serviço 1: Confidence Thresholds
+    confidence_thresholds:
+      enabled: true
+      thresholds:
+        approval: 0.75
+        rejection: 0.35
+        high_confidence: 0.85
+        low_confidence: 0.5
+    
+    # Serviço 2: Contextual Analyzer
+    contextual_analysis:
+      enabled: true
+      check_consistency: true
+      analyze_source_reliability: true
+      verify_temporal_coherence: true
+    
+    # Serviço 3: Rule Engine
+    rule_engine:
+      enabled: true
+      strict_mode: false
+      auto_fix: true
+    
+    # Serviço 4: LLM Reasoning Service
+    llm_reasoning:
+      enabled: true
+      max_reasoning_depth: 5
+      confidence_threshold: 0.6
+      provider: "gemini"
+      model: "gemini-1.5-flash"
+    
+    # Serviço 5: Bias & Disinformation Detector
+    bias_detection:
+      enabled: true
+      bias_keywords:
+        - "sempre"
+        - "nunca"
+        - "todos"
+        - "ninguém"
+      disinformation_patterns:
+        - "fake news"
+        - "conspiração"
+    
+    # Serviço 6: Sentiment Analyzer
+    sentiment_analysis:
+      enabled: true
+      language: "pt"
+      detailed_analysis: true
+    
+    # Serviço 7: AI Verification Service
+    ai_verification:
+      enabled: true
+      verification_threshold: 0.7
+    
+    # Serviço 8: External AI Integration
+    external_ai_integration:
+      enabled: true
+      fallback_models:
+        - "gpt-4"
+        - "claude-3"
+    
+    # Serviço 9: External Review Agent
+    external_review:
+      enabled: true
+      auto_review: true
+
+# Configurações de fine-tuning específicas
+fine_tuning:
+  method: "lora"                 # Método (lora, qlora, full)
+  target_task: "text_analysis"   # Tarefa alvo
+  domain: "content_moderation"   # Domínio
+  
+  # Prompts de treinamento
+  prompts:
+    system_prompt: |
+      Você é um agente de IA especializado em análise de conteúdo.
+      Sua função é analisar textos e fornecer insights sobre:
+      - Sentimento (positivo, negativo, neutro)
+      - Viés e desinformação
+      - Qualidade e confiabilidade
+      - Contexto e relevância
+    
+    instruction_template: |
+      ### Instrução:
+      {instruction}
+      
+      ### Entrada:
+      {input}
+      
+      ### Resposta:
+      {output}
+
+# Configurações de checkpoint e recuperação
+checkpoint:
+  resume_from_checkpoint: null   # Caminho para checkpoint (null = novo treinamento)
+  save_total_limit: 3            # Número máximo de checkpoints salvos
+  load_best_model_at_end: true   # Carregar melhor modelo no final
+
+# Configurações avançadas
+advanced:
+  gradient_accumulation_steps: 4
+  eval_accumulation_steps: 1
+  dataloader_pin_memory: true
+  group_by_length: false
+  length_column_name: "length"
+  report_to: []                  # Ferramentas de report (tensorboard, wandb)
